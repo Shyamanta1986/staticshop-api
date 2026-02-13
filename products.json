@@ -134,9 +134,25 @@
     }
   ],
   "aggregations": {
+    "books": {
+      "count": 5,
+      "inventoryValue": 193885.15
+    },
+    "clothing": {
+      "count": 4,
+      "inventoryValue": 89699.60
+    },
+    "electronics": {
+      "count": 2,
+      "inventoryValue": 23007.90
+    },
     "home": {
       "count": 3,
       "inventoryValue": 94399.64
+    },
+    "sports": {
+      "count": 2,
+      "inventoryValue": 36646.96
     }
   }
 }
